@@ -19,7 +19,7 @@
 <style>
 /* VOICE: calm, precise, credible — an engineer who builds working AI.
    IDEA: an inspection instrument — the page reads like a scan readout.
-   PICTURE: a detection frame scanning an undercarriage, boxes locking on.
+   PICTURE: four live panels — assistant, dashboard, vision, energy.
    COLOUR and TYPE: aluminium, black, one orange pointer; Geist 500 + Geist.
    LAYOUT: hero readout with the scan, then long bands: projects, services, contact. */
 :root{color-scheme:light dark;
@@ -57,9 +57,6 @@ nav ul a:hover{color:var(--ink)}
 .btn:focus-visible,nav a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .scan{position:relative;aspect-ratio:4/3;background:#101113;border-radius:14px;overflow:hidden;box-shadow:0 20px 50px -20px rgba(0,0,0,.45)}
 .scan svg{position:absolute;inset:0;width:100%;height:100%}
-.sweep{animation:sweep 4.5s ease-in-out infinite alternate}
-@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(520px)}}
-@media(prefers-reduced-motion:reduce){.sweep{animation:none}}
 .readout{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:28px}
 .readout div{background:var(--panel);padding:12px 14px}
 .readout b{display:block;font-size:15px;font-weight:500}
@@ -169,34 +166,50 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
     </div>
     <div class="readout" id="readout"></div>
   </div>
-  <div class="scan" role="img" aria-label="AI scan detecting rust spots on a vehicle undercarriage">
-    <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2d32"/><stop offset="1" stop-color="#17191c"/></linearGradient>
-        <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#ff4f00" stop-opacity="0"/><stop offset=".85" stop-color="#ff4f00" stop-opacity=".28"/><stop offset="1" stop-color="#ff4f00" stop-opacity=".9"/></linearGradient>
-        <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
-      </defs>
+  <div class="scan" role="img" aria-label="Ebanda EnerTech services: virtual assistant, data dashboards, computer vision and energy data">
+    <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid meet">
+      <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
       <rect width="640" height="480" fill="url(#grid)"/>
-      <!-- undercarriage -->
-      <rect x="60" y="150" width="520" height="180" rx="40" fill="url(#g1)" stroke="#3a3e44"/>
-      <rect x="110" y="190" width="420" height="22" rx="11" fill="#33373d"/>
-      <rect x="110" y="268" width="420" height="22" rx="11" fill="#33373d"/>
-      <rect x="300" y="170" width="40" height="140" rx="8" fill="#2c3035"/>
-      <g fill="#0c0d0f" stroke="#3a3e44"><ellipse cx="135" cy="150" rx="52" ry="22"/><ellipse cx="505" cy="150" rx="52" ry="22"/><ellipse cx="135" cy="330" rx="52" ry="22"/><ellipse cx="505" cy="330" rx="52" ry="22"/></g>
-      <!-- rust spots -->
-      <g fill="#a0522d" opacity=".85"><circle cx="200" cy="232" r="9"/><circle cx="213" cy="240" r="6"/><circle cx="420" cy="285" r="10"/><circle cx="433" cy="276" r="5"/><circle cx="360" cy="205" r="6"/></g>
-      <!-- detections -->
-      <g fill="none" stroke="#ff4f00" stroke-width="2.5"><rect x="182" y="216" width="46" height="38" rx="3"/><rect x="402" y="262" width="48" height="40" rx="3"/><rect x="346" y="192" width="28" height="26" rx="3"/></g>
-      <g font-family="Geist,system-ui,sans-serif" font-size="13" fill="#fff">
-        <rect x="182" y="196" width="88" height="20" fill="#ff4f00"/><text x="188" y="211">rust 0.91</text>
-        <rect x="402" y="242" width="88" height="20" fill="#ff4f00"/><text x="408" y="257">rust 0.87</text>
-        <rect x="346" y="172" width="88" height="20" fill="#ff4f00"/><text x="352" y="187">rust 0.64</text>
+      <g fill="#17191c" stroke="#33363b"><rect x="20" y="20" width="292" height="212" rx="12"/><rect x="328" y="20" width="292" height="212" rx="12"/><rect x="20" y="248" width="292" height="212" rx="12"/><rect x="328" y="248" width="292" height="212" rx="12"/></g>
+      <g font-family="Geist,system-ui,sans-serif" font-size="12" fill="#a3a7ae" letter-spacing=".04em">
+        <text x="40" y="48" data-i18n="viz_ai">VIRTUAL ASSISTANT</text>
+        <text x="348" y="48" data-i18n="viz_data">DASHBOARDS</text>
+        <text x="40" y="276" data-i18n="viz_cv">COMPUTER VISION</text>
+        <text x="348" y="276" data-i18n="viz_energy">ENERGY DATA</text>
       </g>
-      <!-- sweep -->
-      <g class="sweep"><rect x="-60" y="0" width="120" height="480" fill="url(#beam)"/><rect x="58" y="0" width="2" height="480" fill="#ff4f00"/></g>
-      <!-- frame corners -->
-      <g stroke="#ecedef" stroke-width="3" fill="none" opacity=".7"><path d="M24 64V24H64"/><path d="M576 24H616V64"/><path d="M24 416V456H64"/><path d="M616 416V456H576"/></g>
-      <text x="40" y="440" font-family="Geist,system-ui,sans-serif" font-size="14" fill="#a3a7ae">Illustration · undercarriage inspection concept</text>
+      <g fill="#ff4f00"><circle cx="292" cy="44" r="4"/><circle cx="600" cy="44" r="4"/><circle cx="292" cy="272" r="4"/><circle cx="600" cy="272" r="4"/></g>
+      <!-- assistant -->
+      <g font-family="Geist,system-ui,sans-serif" font-size="13">
+        <rect x="40" y="66" width="228" height="34" rx="10" fill="#2a2d32"/><text x="52" y="88" fill="#ecedef" data-i18n="viz_q">Can I book an oil change?</text>
+        <rect x="92" y="110" width="200" height="50" rx="10" fill="#ff4f00"/><text x="104" y="131" fill="#fff" data-i18n="viz_a1">Yes! Tomorrow 10:00</text><text x="104" y="149" fill="#fff" data-i18n="viz_a2">or 2:00. Which suits you?</text>
+        <rect x="40" y="170" width="120" height="34" rx="10" fill="#2a2d32"/><text x="52" y="192" fill="#ecedef" data-i18n="viz_pick">10:00, please</text>
+        <text x="292" y="220" text-anchor="end" font-size="11" fill="#a3a7ae" data-i18n="viz_time">9:12 PM · request saved</text>
+      </g>
+      <!-- dashboard -->
+      <g font-family="Geist,system-ui,sans-serif">
+        <text x="348" y="84" font-size="26" font-weight="600" fill="#ecedef">+18%</text>
+        <text x="432" y="84" font-size="12" fill="#a3a7ae" data-i18n="viz_kpi">quote requests</text>
+        <g fill="#3a3e44"><rect x="352" y="170" width="26" height="42" rx="3"/><rect x="390" y="156" width="26" height="56" rx="3"/><rect x="428" y="160" width="26" height="52" rx="3"/><rect x="466" y="140" width="26" height="72" rx="3"/><rect x="504" y="128" width="26" height="84" rx="3"/></g>
+        <rect x="542" y="108" width="26" height="104" rx="3" fill="#ff4f00"/>
+        <path d="M365 150 L403 138 L441 142 L479 120 L517 108 L555 92" fill="none" stroke="#ecedef" stroke-width="2"/>
+      </g>
+      <!-- computer vision: industrial pipe -->
+      <g>
+        <rect x="40" y="330" width="252" height="44" rx="6" fill="#2c3035" stroke="#3a3e44"/>
+        <rect x="40" y="394" width="252" height="44" rx="6" fill="#2c3035" stroke="#3a3e44"/>
+        <g fill="#3a3e44"><rect x="100" y="324" width="10" height="56"/><rect x="220" y="388" width="10" height="56"/></g>
+        <g fill="#a0522d" opacity=".9"><circle cx="160" cy="350" r="8"/><circle cx="172" cy="356" r="5"/><circle cx="252" cy="414" r="7"/></g>
+        <g fill="none" stroke="#ff4f00" stroke-width="2.5"><rect x="146" y="338" width="38" height="28" rx="3"/><rect x="240" y="402" width="26" height="24" rx="3"/></g>
+        <g font-family="Geist,system-ui,sans-serif" font-size="11" fill="#fff"><rect x="146" y="320" width="86" height="17" fill="#ff4f00"/><text x="151" y="333" data-i18n="viz_det">corrosion 0.91</text></g>
+      </g>
+      <!-- energy -->
+      <g font-family="Geist,system-ui,sans-serif">
+        <path d="M352 300 V438 H600" fill="none" stroke="#3a3e44"/>
+        <path d="M356 312 C390 318 410 350 440 368 S500 392 520 398" fill="none" stroke="#ecedef" stroke-width="2.5"/>
+        <path d="M520 398 C545 404 570 408 596 410" fill="none" stroke="#ff4f00" stroke-width="2.5" stroke-dasharray="6 5"/>
+        <circle cx="520" cy="398" r="4" fill="#ff4f00"/>
+        <text x="596" y="430" text-anchor="end" font-size="11" fill="#a3a7ae" data-i18n="viz_fc">production forecast</text>
+      </g>
     </svg>
   </div>
 </header>
@@ -311,6 +324,9 @@ nav_problem:["Problem","Problème"],
  contact_lead:["Business owner or recruiter, write to us directly. We usually reply within one business day.","Entrepreneur ou recruteur, écrivez-nous directement. Nous répondons en général en un jour ouvrable."],
  email:["Email","Courriel"],
  rights:["All rights reserved","Tous droits réservés"],
+ viz_ai:["VIRTUAL ASSISTANT","ASSISTANT VIRTUEL"],viz_data:["DASHBOARDS","TABLEAUX DE BORD"],viz_cv:["COMPUTER VISION","VISION PAR ORDINATEUR"],viz_energy:["ENERGY DATA","DONNÉES ÉNERGIE"],
+ viz_q:["Can I book an oil change?","Je peux réserver une vidange ?"],viz_a1:["Yes! Tomorrow 10:00","Oui ! Demain 10 h"],viz_a2:["or 2:00. Which suits you?","ou 14 h. Laquelle ?"],viz_time:["9:12 PM · request saved","21 h 12 · demande enregistrée"],
+ viz_pick:["10:00, please","10 h, merci"],viz_kpi:["quote requests","demandes de devis"],viz_det:["corrosion 0.91","corrosion 0,91"],viz_fc:["production forecast","prévision de production"],
  hours_h:["Availability","Disponibilités"],hours_days:["Monday to Friday, 9:00 AM – 5:00 PM","Lundi au vendredi, 9 h à 17 h"],hours_note:["Mountain Time · closed weekends","Heure des Rocheuses · fermé la fin de semaine"],hours_footer:["Mon–Fri 9:00 AM – 5:00 PM","Lun–ven 9 h – 17 h"],
  footer:["Our AI assistants always tell people they are talking to an AI and offer a way to reach a person. Personal information collected through our tools is handled in line with Alberta’s Personal Information Protection Act (PIPA), used only for the purpose stated and never sold.","Nos assistants IA indiquent toujours qu’ils sont une IA et offrent un moyen de joindre une personne. Les renseignements personnels recueillis par nos outils sont traités conformément à la loi albertaine sur la protection des renseignements personnels (PIPA), utilisés seulement pour l’objectif indiqué et jamais vendus."]
 };
