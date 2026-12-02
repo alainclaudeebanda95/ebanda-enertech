@@ -140,6 +140,7 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
 .stat p{margin:0 0 10px}.stat a{font-size:13px;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:8px 14px;font-size:15px}
+.process{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.process li{display:flex;gap:12px;background:var(--card,#fff);border:1px solid var(--line);border-radius:14px;padding:18px}.process .pn{flex:none;width:30px;height:30px;border-radius:50%;background:#ff4f00;color:#fff;display:grid;place-items:center;font-weight:600}.process h3{font-size:17px;margin:2px 0 6px}.process p{margin:0;color:var(--mute);font-size:15px}
 .audit{margin-top:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#101113;color:#ecedef;border-radius:14px;padding:24px}
 .audit h3{margin-bottom:6px}.audit p{margin:0;color:#a3a7ae;max-width:62ch}
 </style>
@@ -151,11 +152,11 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
   <div class="wrap">
     <a class="logo" href="#top"><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true"><rect x="0" y="0" width="100" height="100" rx="22.00" fill="#101113"/><rect x="27.00" y="25.00" width="12.00" height="50.00" rx="3.00" fill="#ffffff"/><rect x="27.00" y="25.00" width="46.00" height="12.00" rx="3.00" fill="#ffffff"/><rect x="27.00" y="63.00" width="46.00" height="12.00" rx="3.00" fill="#ffffff"/><rect x="27.00" y="44.00" width="30.00" height="12.00" rx="3.00" fill="#ffffff"/><path transform="translate(0.00 0.00) scale(1.0000)" d="M68 38.5C68 38.5 75.5 47.5 75.5 53A7.5 7.5 0 0 1 60.5 53C60.5 47.5 68 38.5 68 38.5Z" fill="#ff4f00"/></svg><span>Ebanda <span class="lt">EnerTech</span></span></a>
     <ul>
-      <li><a href="#about" data-i18n="nav_about"></a></li>
-      <li><a href="#problem" data-i18n="nav_problem"></a></li>
-      <li><a href="#projects" data-i18n="nav_projects"></a></li>
-      <li><a href="#demo" data-i18n="nav_demo"></a></li>
       <li><a href="#services" data-i18n="nav_services"></a></li>
+      <li><a href="#process" data-i18n="nav_process"></a></li>
+      <li><a href="#demo" data-i18n="nav_demo"></a></li>
+      <li><a href="#projects" data-i18n="nav_projects"></a></li>
+      <li><a href="#about" data-i18n="nav_about"></a></li>
       <li><a href="#contact" data-i18n="nav_contact"></a></li>
     </ul>
     <button class="lang" id="lang" type="button" aria-label="Switch language">FR</button>
@@ -168,7 +169,7 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
     <p class="role"><b>Ebanda EnerTech</b> · <span data-i18n="role"></span></p>
     <p class="lead" data-i18n="lead"></p>
     <div class="btns">
-      <a class="btn main" href="#demo" data-i18n="btn_demo"></a>
+      <a class="btn main" href="#services" data-i18n="btn_serv"></a>
       <a class="btn" href="#contact" data-i18n="btn_contact"></a>
     </div>
     <div class="readout" id="readout"></div>
@@ -221,30 +222,28 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
   </div>
 </header>
 
-<section id="about" class="band">
+<section id="services" class="band">
   <div class="wrap">
-    <div class="two">
-      <div>
-        <h2 data-i18n="about_h"></h2>
-        <p class="lead" data-i18n="about_lead"></p>
-        <p data-i18n="about_p1"></p>
-        <p data-i18n="about_p2"></p>
-      </div>
-      <ul class="facts" id="facts"></ul>
-    </div>
-    <h3 class="sub" data-i18n="journey_h"></h3>
-    <ol class="journey" id="journey"></ol>
-    <div class="mv" id="mv"></div>
-    <h3 class="sub" data-i18n="culture_h"></h3>
-    <div class="values" id="values"></div>
+    <h2 data-i18n="serv_h"></h2>
+    <p class="lead" data-i18n="serv_lead"></p>
+    <div class="grid" id="serviceGrid"></div>
   </div>
 </section>
 
-<section id="projects" class="band">
+<section id="process" class="band">
   <div class="wrap">
-    <h2 data-i18n="proj_h"></h2>
-    <p class="lead" data-i18n="proj_lead"></p>
-    <div class="grid" id="projectGrid"></div>
+    <h2 data-i18n="proc_h"></h2>
+    <p class="lead" data-i18n="proc_lead"></p>
+    <ol class="process" id="processList"></ol>
+  </div>
+</section>
+
+<section id="problem" class="band">
+  <div class="wrap">
+    <h2 data-i18n="prob_h"></h2>
+    <p class="lead" data-i18n="prob_lead"></p>
+    <div class="stats" id="stats"></div>
+    <div class="audit"><div><h3 data-i18n="audit_h"></h3><p data-i18n="audit_p"></p></div><a class="btn main" href="#contact" data-i18n="audit_btn"></a></div>
   </div>
 </section>
 
@@ -265,20 +264,30 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
   </div>
 </section>
 
-<section id="problem" class="band">
+<section id="projects" class="band">
   <div class="wrap">
-    <h2 data-i18n="prob_h"></h2>
-    <p class="lead" data-i18n="prob_lead"></p>
-    <div class="stats" id="stats"></div>
-    <div class="audit"><div><h3 data-i18n="audit_h"></h3><p data-i18n="audit_p"></p></div><a class="btn main" href="#contact" data-i18n="audit_btn"></a></div>
+    <h2 data-i18n="proj_h"></h2>
+    <p class="lead" data-i18n="proj_lead"></p>
+    <div class="grid" id="projectGrid"></div>
   </div>
 </section>
 
-<section id="services" class="band">
+<section id="about" class="band">
   <div class="wrap">
-    <h2 data-i18n="serv_h"></h2>
-    <p class="lead" data-i18n="serv_lead"></p>
-    <div class="grid" id="serviceGrid"></div>
+    <div class="two">
+      <div>
+        <h2 data-i18n="about_h"></h2>
+        <p class="lead" data-i18n="about_lead"></p>
+        <p data-i18n="about_p1"></p>
+        <p data-i18n="about_p2"></p>
+      </div>
+      <ul class="facts" id="facts"></ul>
+    </div>
+    <h3 class="sub" data-i18n="journey_h"></h3>
+    <ol class="journey" id="journey"></ol>
+    <div class="mv" id="mv"></div>
+    <h3 class="sub" data-i18n="culture_h"></h3>
+    <div class="values" id="values"></div>
     <h3 class="sub" data-i18n="skills_h"></h3>
     <div class="skills" id="skillGrid"></div>
   </div>
@@ -296,7 +305,6 @@ footer{background:#101113;color:#a3a7ae;font-size:13px;padding:20px max(5vw,16px
     </div>
   </div>
 </section>
-
 <footer><div class="wrap"><p>© 2026 Ebanda EnerTech · Alain Claude Ebanda · <span data-i18n="rights"></span> · Calgary, Alberta · <span data-i18n="hours_footer"></span></p><p data-i18n="footer"></p></div></footer>
 
 <script>
@@ -310,26 +318,30 @@ nav_problem:["Problem","Problème"],
  audit_h:["Business assessment · $250","Évaluation d’entreprise · 250 $"],
  audit_p:["Not sure where you lose time or customers? For one week, note the calls, messages and tasks that slip through. We then review the numbers together and deliver a short written report: where you lose time and customers, and what to fix first. The $250 fee is credited to your project if you go ahead.","Vous ne savez pas où vous perdez du temps ou des clients ? Pendant une semaine, notez les appels, messages et tâches qui vous échappent. Nous analysons ensuite les chiffres ensemble et vous remettons un court rapport écrit : où vous perdez du temps et des clients, et quoi régler en premier. Les 250 $ sont déduits de votre projet si vous allez de l’avant."],
  audit_btn:["Book an assessment","Réserver une évaluation"],
- h1:["Turning engineering problems into AI solutions.","Transformer les problèmes d’ingénierie en solutions d’IA."],
+ btn_serv:["See what we provide","Voir ce que nous offrons"],
+ nav_process:["How we work","Notre méthode"],
+ proc_h:["How a project works","Comment se déroule un projet"],
+ proc_lead:["The same four steps for every client, from a small business assistant to an energy analytics project.","Les mêmes quatre étapes pour chaque client, de l’assistant pour une PME au projet d’analyse énergétique."],
+ h1:["AI, data and energy solutions for Calgary businesses.","Des solutions d’IA, de données et d’énergie pour les entreprises de Calgary."],
  role:["Founded by Alain Claude Ebanda · Calgary, Alberta","Fondée par Alain Claude Ebanda · Calgary, Alberta"],
- lead:["We build practical AI tools — chatbots, dashboards and computer vision — that save businesses time, capture every customer request and turn data into clear decisions.","Nous créons des outils d’IA concrets — chatbots, tableaux de bord et vision par ordinateur — qui font gagner du temps aux entreprises, ne laissent passer aucune demande client et transforment les données en décisions claires."],
+ lead:["We build and install five practical tools: a website assistant and a phone assistant that answer your customers 24/7, dashboards that make your numbers clear, analytics for energy and operations teams, and AI visual inspection of equipment. Fixed starting prices, local support.","Nous créons et installons cinq outils concrets : un assistant web et un assistant téléphonique qui répondent à vos clients 24 h/24, des tableaux de bord qui rendent vos chiffres clairs, de l’analyse de données pour les équipes énergie et opérations, et l’inspection visuelle d’équipement par IA. Prix de départ fixes, soutien local."],
  btn_demo:["Try the live demo","Essayer la démo"],btn_contact:["Contact us","Nous contacter"],
  about_h:["About Ebanda EnerTech","À propos d’Ebanda EnerTech"],
  about_lead:["A Calgary energy and technology company founded by Alain Claude Ebanda. We bring practical, honest AI and IT solutions to small businesses and the energy sector.","Une entreprise calgarienne d’énergie et de technologie fondée par Alain Claude Ebanda. Nous apportons des solutions d’IA et d’informatique concrètes et honnêtes aux PME et au secteur de l’énergie."],
  about_p1:["Alain’s background is in oil and gas: analysing reservoir and drilling data, modelling water and gas injection in the ECLIPSE reservoir simulator, and managing production finance, land records and regulatory documents. Today he brings that field knowledge together with AI and data analytics.","Le parcours d’Alain vient du pétrole et du gaz : analyse de données de réservoir et de forage, modélisation de l’injection d’eau et de gaz avec le simulateur ECLIPSE, et gestion des finances de production, des dossiers fonciers et des documents réglementaires. Aujourd’hui, il réunit cette connaissance du terrain avec l’IA et l’analyse de données."],
  about_p2:["That mix of field knowledge and technical skill is what Ebanda EnerTech offers: we understand your operations before we write a line of code.","C’est ce mélange de terrain et de technique qu’offre Ebanda EnerTech : nous comprenons vos opérations avant d’écrire une seule ligne de code."],
  journey_h:["The journey","Le parcours"],culture_h:["Our culture","Notre culture"],
- proj_h:["Projects","Projets"],
- proj_lead:["Applied work in energy, computer vision, NLP and data. Each card shows the problem, the approach and the tools.","Des projets appliqués en énergie, vision par ordinateur, NLP et données. Chaque fiche présente le problème, l’approche et les outils."],
+ proj_h:["Our technical work","Nos réalisations techniques"],
+ proj_lead:["Projects that show what we can build for you: computer vision, energy and reservoir data, language and analytics.","Des projets qui montrent ce que nous pouvons construire pour vous : vision par ordinateur, données énergétiques et de réservoir, langage et analyse."],
  demo_h:["Live demo: a virtual assistant for your business","Démo en direct : un assistant virtuel pour votre entreprise"],
  demo_lead:["Pick a business type — auto repair, cleaning, salon, restaurant, real estate or plumbing — and see what its customers would see at 10 p.m.: an assistant that answers questions and collects requests.","Choisissez un type d’entreprise — garage, nettoyage, salon, restaurant, immobilier ou plomberie — et voyez ce que ses clients verraient à 22 h : un assistant qui répond aux questions et recueille les demandes."],
  demo_btn:["Open the demo","Ouvrir la démo"],demo_sites:["Try it for your industry","Essayer pour votre secteur"],
- demo_note:["Fictional businesses and sample data. No message is sent.","Entreprises fictives et données d’exemple. Aucun message n’est envoyé."],
- serv_h:["Services for businesses","Services aux entreprises"],
- serv_lead:["Practical AI for Calgary businesses: fewer missed requests, faster quotes, clearer numbers. Every project starts with a 20-minute discovery call and a demo on sample data.","De l’IA concrète pour les entreprises de Calgary : moins de demandes perdues, des devis plus rapides, des chiffres plus clairs. Chaque projet commence par un appel découverte de 20 minutes et une démo sur des données d’exemple."],
+ demo_note:["Example set-ups with sample data. No message is sent.","Exemples de configuration avec des données d’exemple. Aucun message n’est envoyé."],
+ serv_h:["What we provide","Ce que nous offrons"],
+ serv_lead:["Five services, each with a clear starting price. You pay for a working tool, installed and supported, not for hours.","Cinq services, chacun avec un prix de départ clair. Vous payez pour un outil qui fonctionne, installé et suivi, pas pour des heures."],
  skills_h:["Technical skills","Compétences techniques"],
  contact_h:["Let’s talk about your project.","Parlons de votre projet."],
- contact_lead:["Business owner or recruiter, write to us directly. We usually reply within one business day.","Entrepreneur ou recruteur, écrivez-nous directement. Nous répondons en général en un jour ouvrable."],
+ contact_lead:["Tell us what slows your business down. We usually reply within one business day.","Dites-nous ce qui ralentit votre entreprise. Nous répondons en général en un jour ouvrable."],
  email:["Email","Courriel"],
  rights:["All rights reserved","Tous droits réservés"],
  viz_ai:["VIRTUAL ASSISTANT","ASSISTANT VIRTUEL"],viz_data:["DASHBOARDS","TABLEAUX DE BORD"],viz_cv:["COMPUTER VISION","VISION PAR ORDINATEUR"],viz_energy:["ENERGY DATA","DONNÉES ÉNERGIE"],
@@ -340,7 +352,7 @@ nav_problem:["Problem","Problème"],
  hours_h:["Availability","Disponibilités"],hours_days:["Monday to Friday, 9:00 AM – 5:00 PM","Lundi au vendredi, 9 h à 17 h"],hours_note:["Mountain Time · closed weekends","Heure des Rocheuses · fermé la fin de semaine"],hours_footer:["Mon–Fri 9:00 AM – 5:00 PM","Lun–ven 9 h – 17 h"],
  footer:["Our AI assistants always introduce themselves as virtual assistants and offer a way to reach a person. Personal information collected through our tools is handled in line with Alberta’s Personal Information Protection Act (PIPA), used only for the purpose stated and never sold.","Nos assistants IA se présentent toujours comme des assistants virtuels et offrent un moyen de joindre une personne. Les renseignements personnels recueillis par nos outils sont traités conformément à la loi albertaine sur la protection des renseignements personnels (PIPA), utilisés seulement pour l’objectif indiqué et jamais vendus."]
 };
-const readout=[["Vision","Vision","Detection, CNNs","Détection, CNN"],["Language","Langage","Chatbots, NLP","Chatbots, NLP"],["Data","Données","Dashboards, ML","Tableaux de bord, ML"],["Energy","Énergie","Reservoir simulation","Simulation de réservoir"]];
+const readout=[["Assistants","Assistants","Website and phone, 24/7","Web et téléphone, 24 h/24"],["Dashboards","Tableaux de bord","Clear numbers, automatic","Chiffres clairs, automatiques"],["Energy","Énergie","Production and operations data","Données de production et d’opérations"],["Inspection","Inspection","AI visual checks","Contrôle visuel par IA"]];
 const facts=[["Founder","Fondateur","Alain Claude Ebanda","Alain Claude Ebanda"],["Based in","Basée à","Calgary, Alberta","Calgary, Alberta"],["Expertise","Expertise","Oil and gas, data analytics and AI","Pétrole et gaz, analyse de données et IA"],["Education","Formation","Bachelor’s and Master’s, Petroleum Engineering","Baccalauréat et maîtrise en génie pétrolier"],["Languages","Langues","English, French","Anglais, français"],["We serve","Clients","Service businesses, local shops and energy teams","Entreprises de services, commerces et équipes de l’énergie"]];
 const journey=[["Education","Études","Bachelor’s and Master’s degrees in petroleum engineering. Master’s research on secondary recovery: water and gas injection to optimize oil recovery, modelled with ECLIPSE.","Baccalauréat et maîtrise en génie pétrolier. Recherche de maîtrise sur la récupération secondaire : injection d’eau et de gaz pour optimiser la récupération du pétrole, modélisée avec ECLIPSE."],
  ["Oil company","Compagnie pétrolière","Administration: records, reports and office systems.","Administration : dossiers, rapports et systèmes de bureau."],
@@ -381,6 +393,10 @@ const projects=[
   s:["A function-based neural network for text classification, from preprocessing to evaluation.","Un réseau de neurones pour la classification de texte, du prétraitement à l’évaluation."],
   r:["Text classifier built and evaluated end to end.","Classificateur de texte construit et évalué de bout en bout."],tags:["NLP","Neural Networks","Text"]}
 ];
+const proc=[["Discovery call","Appel découverte","20 minutes to understand your business and what you want to fix.","20 minutes pour comprendre votre entreprise et ce que vous voulez régler."],
+ ["Business assessment · $250","Évaluation d’entreprise · 250 $","We measure where you lose time or customers and recommend what to build first. Credited to your project.","Nous mesurons où vous perdez du temps ou des clients et recommandons quoi construire en premier. Déduit de votre projet."],
+ ["Proposal and build","Proposition et réalisation","A written proposal with a fixed price and timeline, then we build, test and install the tool.","Une proposition écrite avec prix fixe et délai, puis nous construisons, testons et installons l’outil."],
+ ["Training and support","Formation et suivi","Your team is trained, we adjust for 30 days, then monitor and report on results.","Votre équipe est formée, nous ajustons pendant 30 jours, puis nous suivons et rapportons les résultats."]];
 const services=[
  {t:["AI Virtual Assistant and Quote Requests","Assistant virtuel IA et demandes de devis"],p:["A website assistant that answers common questions 24/7 and collects quote and appointment requests, so no lead is lost after hours.","Un assistant sur votre site qui répond aux questions 24 h sur 24 et recueille les demandes de devis et de rendez-vous, pour ne perdre aucun client après les heures d’ouverture."],
   who:["Garages, cleaning, salons, restaurants, trades, real estate","Garages, nettoyage, salons, restaurants, métiers, immobilier"],price:["From $1,500 setup + $150/month","À partir de 1 500 $ d’installation + 150 $/mois"],flag:["Main offer","Offre principale"]},
@@ -420,6 +436,7 @@ function render(){
  document.getElementById('lang').textContent=L?'EN':'FR';
  document.getElementById('readout').innerHTML=readout.map(r=>`<div><b>${esc(r[L])}</b><span>${esc(r[2+L])}</span></div>`).join('');
  document.getElementById('facts').innerHTML=facts.map(f=>`<li><span>${esc(f[L])}</span>${esc(f[2+L])}</li>`).join('');
+ document.getElementById('processList').innerHTML=proc.map((j,i)=>`<li><b class="pn">${i+1}</b><div><h3>${esc(j[L])}</h3><p>${esc(j[2+L])}</p></div></li>`).join('');
  document.getElementById('journey').innerHTML=journey.map(j=>`<li><b>${esc(j[L])}</b><span>${esc(j[2+L])}</span></li>`).join('');
  document.getElementById('mv').innerHTML=mv.map(m=>`<div><h3>${esc(m[L])}</h3><p>${esc(m[2+L])}</p></div>`).join('');
  document.getElementById('values').innerHTML=values.map(v=>`<div><b>${esc(v[L])}</b><span>${esc(v[2+L])}</span></div>`).join('');
