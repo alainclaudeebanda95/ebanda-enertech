@@ -1,0 +1,168 @@
+{
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "color": "#ff4f00",
+ "phone": "(437) 605-7968",
+ "email": "ebandaenertech@gmail.com",
+ "booking": true,
+ "quotes": false,
+ "leadEndpoint": "",
+ "aiEndpoint": "",
+ "clientId": "demo-salon",
+ "businessName": "Demo Hair Studio",
+ "headerColor": "#9d174d",
+ "heroColor": "#9d174d",
+ "sector": "Salon",
+ "sectorFr": "Salon de coiffure",
+ "tagline": "Cuts, colour and styling in Calgary. Book your next visit any time.",
+ "taglineFr": "Coupes, couleurs et coiffures à Calgary. Réservez à toute heure.",
+ "hours": "Tuesday to Saturday, 9:00 AM - 7:00 PM",
+ "hoursFr": "mardi au samedi, 9 h à 19 h",
+ "services": [
+  {
+   "name": "Haircut",
+   "nameFr": "Coupe"
+  },
+  {
+   "name": "Colour",
+   "nameFr": "Couleur"
+  },
+  {
+   "name": "Highlights",
+   "nameFr": "Mèches"
+  },
+  {
+   "name": "Blow-dry and styling",
+   "nameFr": "Brushing et coiffure"
+  },
+  {
+   "name": "Other",
+   "nameFr": "Autre"
+  }
+ ],
+ "siteServices": [
+  {
+   "name": "Women's cut",
+   "desc": "Consultation, wash, cut and style.",
+   "price": "From $65"
+  },
+  {
+   "name": "Men's cut",
+   "desc": "Cut and style, about 30 minutes.",
+   "price": "From $35"
+  },
+  {
+   "name": "Colour",
+   "desc": "Full colour, roots or toner.",
+   "price": "From $95"
+  },
+  {
+   "name": "Highlights",
+   "desc": "Partial or full foils, balayage.",
+   "price": "From $140"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are your hours?",
+   "qFr": "Quelles sont vos heures ?",
+   "a": "We are open Tuesday to Saturday, 9:00 AM to 7:00 PM. Closed Sunday and Monday.",
+   "aFr": "Nous sommes ouverts du mardi au samedi, de 9 h à 19 h. Fermé dimanche et lundi.",
+   "keywords": [
+    "hours",
+    "open",
+    "close",
+    "closed",
+    "saturday",
+    "sunday",
+    "weekend",
+    "heures",
+    "ouvert",
+    "ferme",
+    "samedi",
+    "dimanche",
+    "horaire"
+   ]
+  },
+  {
+   "q": "How much is a haircut?",
+   "qFr": "Combien coûte une coupe ?",
+   "a": "Women's cuts start at $65 and men's cuts at $35. Colour starts at $95.",
+   "aFr": "Les coupes femmes commencent à 65 $ et les coupes hommes à 35 $. La couleur commence à 95 $.",
+   "keywords": [
+    "price",
+    "cost",
+    "how much",
+    "haircut",
+    "cut",
+    "prix",
+    "cout",
+    "combien",
+    "coupe"
+   ]
+  },
+  {
+   "q": "What is your cancellation policy?",
+   "qFr": "Quelle est votre politique d'annulation ?",
+   "a": "Please cancel at least 24 hours before your appointment. Late cancellations may be charged 50% of the service.",
+   "aFr": "Merci d'annuler au moins 24 h avant le rendez-vous. Une annulation tardive peut être facturée 50 % du service.",
+   "keywords": [
+    "cancel",
+    "cancellation",
+    "late",
+    "no show",
+    "annuler",
+    "annulation",
+    "retard"
+   ]
+  },
+  {
+   "q": "Do you take walk-ins?",
+   "qFr": "Acceptez-vous les clients sans rendez-vous ?",
+   "a": "Sometimes, when a stylist is free, but booking is the best way to get a spot.",
+   "aFr": "Parfois, quand une coiffeuse est libre, mais réserver est le plus sûr.",
+   "keywords": [
+    "walk in",
+    "walk-in",
+    "without appointment",
+    "today",
+    "sans rendez",
+    "aujourd"
+   ]
+  },
+  {
+   "q": "Do you sell hair products?",
+   "qFr": "Vendez-vous des produits ?",
+   "a": "Yes, we carry professional shampoos, conditioners and styling products.",
+   "aFr": "Oui, nous vendons des shampooings, revitalisants et produits coiffants professionnels.",
+   "keywords": [
+    "products",
+    "shampoo",
+    "buy",
+    "sell",
+    "produits",
+    "shampooing",
+    "acheter"
+   ]
+  },
+  {
+   "q": "Where are you located?",
+   "qFr": "Où êtes-vous situés ?",
+   "a": "This is a demo business. A real salon's address and parking details would go here.",
+   "aFr": "C'est une entreprise de démonstration. L'adresse et le stationnement du vrai salon iraient ici.",
+   "keywords": [
+    "where",
+    "address",
+    "location",
+    "located",
+    "area",
+    "adresse",
+    "situe",
+    "secteur",
+    "zone"
+   ]
+  }
+ ]
+}

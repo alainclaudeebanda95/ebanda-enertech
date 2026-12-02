@@ -1,48 +1,164 @@
 {
-  "clientId": "test-garage",
-  "businessName": "Demo Auto Service",
-  "languages": ["en", "fr"],
-  "color": "#ff4f00",
-  "headerColor": "#1f3a5f",
-  "phone": "(437) 605-7968",
-  "email": "ebandaenertech@gmail.com",
-  "hours": "Monday to Friday, 8:00 AM - 6:00 PM, Saturday 9:00 AM - 2:00 PM",
-  "hoursFr": "lundi au vendredi, 8 h à 18 h, samedi 9 h à 14 h",
-  "booking": true,
-  "quotes": true,
-  "leadEndpoint": "",
-  "aiEndpoint": "",
-  "services": [
-    {"name": "Oil change", "nameFr": "Vidange"},
-    {"name": "Brakes", "nameFr": "Freins"},
-    {"name": "Winter tires", "nameFr": "Pneus d'hiver"},
-    {"name": "Check engine light", "nameFr": "Voyant moteur"},
-    {"name": "Other", "nameFr": "Autre"}
-  ],
-  "faq": [
-    {"q": "What are your hours?", "qFr": "Quelles sont vos heures ?",
-     "a": "We are open Monday to Friday 8:00 AM to 6:00 PM, and Saturday 9:00 AM to 2:00 PM. Closed Sunday.",
-     "aFr": "Nous sommes ouverts du lundi au vendredi de 8 h à 18 h, et le samedi de 9 h à 14 h. Fermé le dimanche.",
-     "keywords": ["hours", "open", "close", "closed", "saturday", "sunday", "heures", "ouvert", "ferme", "samedi", "dimanche", "horaire"]},
-    {"q": "How much is an oil change?", "qFr": "Combien coûte une vidange ?",
-     "a": "A standard oil change starts at $89 and a synthetic oil change at $119, including a free multi-point check. The exact price depends on your vehicle.",
-     "aFr": "Une vidange standard commence à 89 $ et une vidange synthétique à 119 $, avec inspection incluse. Le prix exact dépend du véhicule.",
-     "keywords": ["oil", "oil change", "synthetic", "price", "cost", "vidange", "huile", "prix", "combien"]},
-    {"q": "Do you install winter tires?", "qFr": "Installez-vous les pneus d'hiver ?",
-     "a": "Yes. Tire swaps start at $79 for 4 tires on rims. We also store tires for $99 per season. Book early: October and November are busy.",
-     "aFr": "Oui. Le changement de pneus commence à 79 $ pour 4 pneus sur jantes. On entrepose aussi les pneus pour 99 $ par saison. Réservez tôt : octobre et novembre sont chargés.",
-     "keywords": ["tire", "tires", "winter", "storage", "swap", "pneu", "pneus", "hiver", "entreposage"]},
-    {"q": "Do you take walk-ins?", "qFr": "Acceptez-vous les clients sans rendez-vous ?",
-     "a": "We take walk-ins for quick jobs when we can, but booking ahead guarantees your spot.",
-     "aFr": "Oui pour les petits travaux quand c'est possible, mais un rendez-vous vous garantit une place.",
-     "keywords": ["walk in", "walk-in", "without appointment", "today", "sans rendez", "aujourd"]},
-    {"q": "Where are you located?", "qFr": "Où êtes-vous situés ?",
-     "a": "This is a demo business, so there is no real address. A real client's address and a map link would go here.",
-     "aFr": "C'est une entreprise de démonstration, donc il n'y a pas de vraie adresse. L'adresse et le lien de carte du client iraient ici.",
-     "keywords": ["where", "address", "location", "located", "parking", "adresse", "situe", "ou etes"]},
-    {"q": "Do you offer a warranty?", "qFr": "Offrez-vous une garantie ?",
-     "a": "Yes, parts and labour are covered for 12 months or 20,000 km, whichever comes first.",
-     "aFr": "Oui, les pièces et la main-d'œuvre sont garanties 12 mois ou 20 000 km, selon la première éventualité.",
-     "keywords": ["warranty", "guarantee", "garantie"]}
-  ]
+ "clientId": "test-garage",
+ "businessName": "Demo Auto Service",
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "color": "#ff4f00",
+ "headerColor": "#1f3a5f",
+ "phone": "(437) 605-7968",
+ "email": "ebandaenertech@gmail.com",
+ "hours": "Monday to Friday, 8:00 AM - 6:00 PM, Saturday 9:00 AM - 2:00 PM",
+ "hoursFr": "lundi au vendredi, 8 h à 18 h, samedi 9 h à 14 h",
+ "booking": true,
+ "quotes": true,
+ "leadEndpoint": "",
+ "aiEndpoint": "",
+ "services": [
+  {
+   "name": "Oil change",
+   "nameFr": "Vidange"
+  },
+  {
+   "name": "Brakes",
+   "nameFr": "Freins"
+  },
+  {
+   "name": "Winter tires",
+   "nameFr": "Pneus d'hiver"
+  },
+  {
+   "name": "Check engine light",
+   "nameFr": "Voyant moteur"
+  },
+  {
+   "name": "Other",
+   "nameFr": "Autre"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are your hours?",
+   "qFr": "Quelles sont vos heures ?",
+   "a": "We are open Monday to Friday 8:00 AM to 6:00 PM, and Saturday 9:00 AM to 2:00 PM. Closed Sunday.",
+   "aFr": "Nous sommes ouverts du lundi au vendredi de 8 h à 18 h, et le samedi de 9 h à 14 h. Fermé le dimanche.",
+   "keywords": [
+    "hours",
+    "open",
+    "close",
+    "closed",
+    "saturday",
+    "sunday",
+    "heures",
+    "ouvert",
+    "ferme",
+    "samedi",
+    "dimanche",
+    "horaire"
+   ]
+  },
+  {
+   "q": "How much is an oil change?",
+   "qFr": "Combien coûte une vidange ?",
+   "a": "A standard oil change starts at $89 and a synthetic oil change at $119, including a free multi-point check. The exact price depends on your vehicle.",
+   "aFr": "Une vidange standard commence à 89 $ et une vidange synthétique à 119 $, avec inspection incluse. Le prix exact dépend du véhicule.",
+   "keywords": [
+    "oil",
+    "oil change",
+    "synthetic",
+    "price",
+    "cost",
+    "vidange",
+    "huile",
+    "prix",
+    "combien"
+   ]
+  },
+  {
+   "q": "Do you install winter tires?",
+   "qFr": "Installez-vous les pneus d'hiver ?",
+   "a": "Yes. Tire swaps start at $79 for 4 tires on rims. We also store tires for $99 per season. Book early: October and November are busy.",
+   "aFr": "Oui. Le changement de pneus commence à 79 $ pour 4 pneus sur jantes. On entrepose aussi les pneus pour 99 $ par saison. Réservez tôt : octobre et novembre sont chargés.",
+   "keywords": [
+    "tire",
+    "tires",
+    "winter",
+    "storage",
+    "swap",
+    "pneu",
+    "pneus",
+    "hiver",
+    "entreposage"
+   ]
+  },
+  {
+   "q": "Do you take walk-ins?",
+   "qFr": "Acceptez-vous les clients sans rendez-vous ?",
+   "a": "We take walk-ins for quick jobs when we can, but booking ahead guarantees your spot.",
+   "aFr": "Oui pour les petits travaux quand c'est possible, mais un rendez-vous vous garantit une place.",
+   "keywords": [
+    "walk in",
+    "walk-in",
+    "without appointment",
+    "today",
+    "sans rendez",
+    "aujourd"
+   ]
+  },
+  {
+   "q": "Where are you located?",
+   "qFr": "Où êtes-vous situés ?",
+   "a": "This is a demo business, so there is no real address. A real client's address and a map link would go here.",
+   "aFr": "C'est une entreprise de démonstration, donc il n'y a pas de vraie adresse. L'adresse et le lien de carte du client iraient ici.",
+   "keywords": [
+    "where",
+    "address",
+    "location",
+    "located",
+    "parking",
+    "adresse",
+    "situe",
+    "ou etes"
+   ]
+  },
+  {
+   "q": "Do you offer a warranty?",
+   "qFr": "Offrez-vous une garantie ?",
+   "a": "Yes, parts and labour are covered for 12 months or 20,000 km, whichever comes first.",
+   "aFr": "Oui, les pièces et la main-d'œuvre sont garanties 12 mois ou 20 000 km, selon la première éventualité.",
+   "keywords": [
+    "warranty",
+    "guarantee",
+    "garantie"
+   ]
+  }
+ ],
+ "tagline": "Oil changes, brakes, tires and diagnostics in Calgary. Book online any time, even after hours.",
+ "taglineFr": "Vidanges, freins, pneus et diagnostics à Calgary. Réservez en ligne à toute heure.",
+ "sector": "Auto repair",
+ "sectorFr": "Garage automobile",
+ "heroColor": "#1f3a5f",
+ "siteServices": [
+  {
+   "name": "Oil change",
+   "desc": "Standard or synthetic, with a multi-point check.",
+   "price": "From $89"
+  },
+  {
+   "name": "Brakes",
+   "desc": "Pads, rotors and inspection.",
+   "price": "Quote on inspection"
+  },
+  {
+   "name": "Winter tires",
+   "desc": "Swaps, balancing and seasonal storage.",
+   "price": "From $79"
+  },
+  {
+   "name": "Diagnostics",
+   "desc": "Check engine light and electrical issues.",
+   "price": "From $120"
+  }
+ ]
 }

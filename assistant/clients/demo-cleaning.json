@@ -1,0 +1,167 @@
+{
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "color": "#ff4f00",
+ "phone": "(437) 605-7968",
+ "email": "ebandaenertech@gmail.com",
+ "booking": true,
+ "quotes": true,
+ "leadEndpoint": "",
+ "aiEndpoint": "",
+ "clientId": "demo-cleaning",
+ "businessName": "Demo Cleaning Co.",
+ "headerColor": "#0f766e",
+ "heroColor": "#0f766e",
+ "sector": "Cleaning",
+ "sectorFr": "Nettoyage",
+ "tagline": "Home and office cleaning across Calgary. Get a quote in 2 minutes, day or night.",
+ "taglineFr": "Nettoyage de maisons et de bureaux à Calgary. Un devis en 2 minutes, jour et nuit.",
+ "hours": "Monday to Saturday, 7:00 AM - 7:00 PM",
+ "hoursFr": "lundi au samedi, 7 h à 19 h",
+ "services": [
+  {
+   "name": "Regular home cleaning",
+   "nameFr": "Ménage régulier"
+  },
+  {
+   "name": "Deep cleaning",
+   "nameFr": "Grand ménage"
+  },
+  {
+   "name": "Move-out cleaning",
+   "nameFr": "Nettoyage de déménagement"
+  },
+  {
+   "name": "Office cleaning",
+   "nameFr": "Nettoyage de bureaux"
+  },
+  {
+   "name": "Other",
+   "nameFr": "Autre"
+  }
+ ],
+ "siteServices": [
+  {
+   "name": "Regular home cleaning",
+   "desc": "Weekly or every two weeks, same cleaner each time.",
+   "price": "From $140"
+  },
+  {
+   "name": "Deep cleaning",
+   "desc": "Inside appliances, baseboards, cabinets.",
+   "price": "From $290"
+  },
+  {
+   "name": "Move-out cleaning",
+   "desc": "Empty homes, ready for inspection.",
+   "price": "From $350"
+  },
+  {
+   "name": "Office cleaning",
+   "desc": "Evenings or weekends, by contract.",
+   "price": "Quote on visit"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are your hours?",
+   "qFr": "Quelles sont vos heures ?",
+   "a": "We clean Monday to Saturday, 7:00 AM to 7:00 PM. The office answers requests every weekday.",
+   "aFr": "Nous faisons le ménage du lundi au samedi, de 7 h à 19 h. Le bureau répond aux demandes en semaine.",
+   "keywords": [
+    "hours",
+    "open",
+    "close",
+    "closed",
+    "saturday",
+    "sunday",
+    "weekend",
+    "heures",
+    "ouvert",
+    "ferme",
+    "samedi",
+    "dimanche",
+    "horaire"
+   ]
+  },
+  {
+   "q": "How much does a cleaning cost?",
+   "qFr": "Combien coûte un ménage ?",
+   "a": "Regular cleaning starts at $140 for a 2-bedroom home. Deep cleaning starts at $290. The exact price depends on size and condition, so we send a quote first.",
+   "aFr": "Le ménage régulier commence à 140 $ pour un 2 chambres. Le grand ménage commence à 290 $. Le prix exact dépend de la taille et de l'état, donc on envoie un devis d'abord.",
+   "keywords": [
+    "price",
+    "cost",
+    "how much",
+    "rate",
+    "prix",
+    "cout",
+    "combien",
+    "tarif"
+   ]
+  },
+  {
+   "q": "Do you bring your own supplies?",
+   "qFr": "Apportez-vous vos produits ?",
+   "a": "Yes, we bring all supplies and equipment. We can use eco-friendly products on request.",
+   "aFr": "Oui, nous apportons tous les produits et l'équipement. Produits écologiques sur demande.",
+   "keywords": [
+    "supplies",
+    "products",
+    "equipment",
+    "eco",
+    "green",
+    "produits",
+    "equipement",
+    "ecologique"
+   ]
+  },
+  {
+   "q": "Are you insured?",
+   "qFr": "Êtes-vous assurés ?",
+   "a": "Yes, our team is insured and bonded.",
+   "aFr": "Oui, notre équipe est assurée et cautionnée.",
+   "keywords": [
+    "insured",
+    "insurance",
+    "bonded",
+    "assure",
+    "assurance"
+   ]
+  },
+  {
+   "q": "Do I need to be home?",
+   "qFr": "Dois-je être à la maison ?",
+   "a": "No. Many clients give us a key or door code. You can also be there for the first visit.",
+   "aFr": "Non. Beaucoup de clients nous laissent une clé ou un code. Vous pouvez aussi être là la première fois.",
+   "keywords": [
+    "home",
+    "key",
+    "be there",
+    "present",
+    "maison",
+    "cle",
+    "code"
+   ]
+  },
+  {
+   "q": "Where are you located?",
+   "qFr": "Où êtes-vous situés ?",
+   "a": "This is a demo business. A real client would list the Calgary areas it serves here.",
+   "aFr": "C'est une entreprise de démonstration. Un vrai client indiquerait ici les quartiers de Calgary desservis.",
+   "keywords": [
+    "where",
+    "address",
+    "location",
+    "located",
+    "area",
+    "adresse",
+    "situe",
+    "secteur",
+    "zone"
+   ]
+  }
+ ]
+}
