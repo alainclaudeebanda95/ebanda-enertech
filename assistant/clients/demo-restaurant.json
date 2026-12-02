@@ -1,163 +1,163 @@
 {
- "languages": [
-  "en",
-  "fr"
- ],
- "color": "#ff4f00",
- "phone": "(437) 605-7968",
- "email": "ebandaenertech@gmail.com",
- "booking": true,
- "quotes": true,
- "leadEndpoint": "",
- "aiEndpoint": "",
- "clientId": "demo-restaurant",
- "businessName": "Your Restaurant",
- "headerColor": "#7c2d12",
- "heroColor": "#7c2d12",
- "sector": "Restaurant",
- "sectorFr": "Restaurant",
- "tagline": "Seasonal dishes in Calgary. Reserve a table or plan a group event online.",
- "taglineFr": "Cuisine de saison à Calgary. Réservez une table ou un événement de groupe en ligne.",
- "hours": "Tuesday to Sunday, 11:30 AM - 10:00 PM",
- "hoursFr": "mardi au dimanche, 11 h 30 à 22 h",
- "services": [
-  {
-   "name": "Table reservation",
-   "nameFr": "Réservation de table"
-  },
-  {
-   "name": "Group or private event",
-   "nameFr": "Groupe ou événement privé"
-  },
-  {
-   "name": "Catering",
-   "nameFr": "Traiteur"
-  },
-  {
-   "name": "Other",
-   "nameFr": "Autre"
-  }
- ],
- "siteServices": [
-  {
-   "name": "Lunch",
-   "desc": "Tuesday to Sunday, 11:30 AM to 2:30 PM.",
-   "price": "Mains from $18"
-  },
-  {
-   "name": "Dinner",
-   "desc": "Seasonal menu, local ingredients.",
-   "price": "Mains from $26"
-  },
-  {
-   "name": "Private events",
-   "desc": "Up to 40 guests, set menus.",
-   "price": "From $45 per person"
-  },
-  {
-   "name": "Catering",
-   "desc": "Office lunches and parties.",
-   "price": "Quote on request"
-  }
- ],
- "faq": [
-  {
-   "q": "What are your hours?",
-   "qFr": "Quelles sont vos heures ?",
-   "a": "We are open Tuesday to Sunday, 11:30 AM to 10:00 PM. The kitchen closes at 9:30 PM. Closed Monday.",
-   "aFr": "Nous sommes ouverts du mardi au dimanche, de 11 h 30 à 22 h. La cuisine ferme à 21 h 30. Fermé le lundi.",
-   "keywords": [
-    "hours",
-    "open",
-    "close",
-    "closed",
-    "saturday",
-    "sunday",
-    "weekend",
-    "heures",
-    "ouvert",
-    "ferme",
-    "samedi",
-    "dimanche",
-    "horaire"
-   ]
-  },
-  {
-   "q": "Do you have vegetarian or gluten-free options?",
-   "qFr": "Avez-vous des options végétariennes ou sans gluten ?",
-   "a": "Yes, the menu has vegetarian dishes and several gluten-free options. Tell us about allergies when you book.",
-   "aFr": "Oui, le menu a des plats végétariens et plusieurs options sans gluten. Signalez vos allergies à la réservation.",
-   "keywords": [
-    "vegetarian",
-    "vegan",
-    "gluten",
-    "allergy",
-    "allergies",
-    "diet",
-    "vegetarien",
-    "sans gluten",
-    "allergie"
-   ]
-  },
-  {
-   "q": "Can you host a group?",
-   "qFr": "Pouvez-vous accueillir un groupe ?",
-   "a": "Yes, up to 40 guests with set menus from $45 per person. Send a request and the manager will call you.",
-   "aFr": "Oui, jusqu'à 40 personnes avec des menus à partir de 45 $ par personne. Faites une demande et le gérant vous rappellera.",
-   "keywords": [
-    "group",
-    "party",
-    "event",
-    "private",
-    "birthday",
-    "groupe",
-    "evenement",
-    "prive",
-    "anniversaire",
-    "fete"
-   ]
-  },
-  {
-   "q": "Is there parking?",
-   "qFr": "Y a-t-il du stationnement ?",
-   "a": "This is an example set-up. A real restaurant would explain parking here.",
-   "aFr": "C'est un exemple de configuration. Un vrai restaurant expliquerait le stationnement ici.",
-   "keywords": [
-    "parking",
-    "park",
-    "stationnement"
-   ]
-  },
-  {
-   "q": "Do you do takeout?",
-   "qFr": "Faites-vous des plats à emporter ?",
-   "a": "Yes, call us to order takeout during opening hours.",
-   "aFr": "Oui, appelez-nous pour commander à emporter pendant les heures d'ouverture.",
-   "keywords": [
-    "takeout",
-    "take out",
-    "pickup",
-    "delivery",
-    "emporter",
-    "livraison"
-   ]
-  },
-  {
-   "q": "Where are you located?",
-   "qFr": "Où êtes-vous situés ?",
-   "a": "This is an example set-up. A real restaurant's address would go here.",
-   "aFr": "C'est un exemple de configuration. L'adresse du vrai restaurant irait ici.",
-   "keywords": [
-    "where",
-    "address",
-    "location",
-    "located",
-    "area",
-    "adresse",
-    "situe",
-    "secteur",
-    "zone"
-   ]
-  }
- ]
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "color": "#ff4f00",
+  "phone": "(437) 605-7968",
+  "email": "ebandaenertech@gmail.com",
+  "booking": true,
+  "quotes": true,
+  "leadEndpoint": "https://script.google.com/macros/s/AKfycbzOvv7fJzY9tTJUM0goe14oRb8a0LFWSFAagyPp3EE3bAGF-os5CQs076z7uIT8HbVz/exec",
+  "aiEndpoint": "",
+  "clientId": "demo-restaurant",
+  "businessName": "Your Restaurant",
+  "headerColor": "#7c2d12",
+  "heroColor": "#7c2d12",
+  "sector": "Restaurant",
+  "sectorFr": "Restaurant",
+  "tagline": "Seasonal dishes in Calgary. Reserve a table or plan a group event online.",
+  "taglineFr": "Cuisine de saison à Calgary. Réservez une table ou un événement de groupe en ligne.",
+  "hours": "Tuesday to Sunday, 11:30 AM - 10:00 PM",
+  "hoursFr": "mardi au dimanche, 11 h 30 à 22 h",
+  "services": [
+    {
+      "name": "Table reservation",
+      "nameFr": "Réservation de table"
+    },
+    {
+      "name": "Group or private event",
+      "nameFr": "Groupe ou événement privé"
+    },
+    {
+      "name": "Catering",
+      "nameFr": "Traiteur"
+    },
+    {
+      "name": "Other",
+      "nameFr": "Autre"
+    }
+  ],
+  "siteServices": [
+    {
+      "name": "Lunch",
+      "desc": "Tuesday to Sunday, 11:30 AM to 2:30 PM.",
+      "price": "Mains from $18"
+    },
+    {
+      "name": "Dinner",
+      "desc": "Seasonal menu, local ingredients.",
+      "price": "Mains from $26"
+    },
+    {
+      "name": "Private events",
+      "desc": "Up to 40 guests, set menus.",
+      "price": "From $45 per person"
+    },
+    {
+      "name": "Catering",
+      "desc": "Office lunches and parties.",
+      "price": "Quote on request"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are your hours?",
+      "qFr": "Quelles sont vos heures ?",
+      "a": "We are open Tuesday to Sunday, 11:30 AM to 10:00 PM. The kitchen closes at 9:30 PM. Closed Monday.",
+      "aFr": "Nous sommes ouverts du mardi au dimanche, de 11 h 30 à 22 h. La cuisine ferme à 21 h 30. Fermé le lundi.",
+      "keywords": [
+        "hours",
+        "open",
+        "close",
+        "closed",
+        "saturday",
+        "sunday",
+        "weekend",
+        "heures",
+        "ouvert",
+        "ferme",
+        "samedi",
+        "dimanche",
+        "horaire"
+      ]
+    },
+    {
+      "q": "Do you have vegetarian or gluten-free options?",
+      "qFr": "Avez-vous des options végétariennes ou sans gluten ?",
+      "a": "Yes, the menu has vegetarian dishes and several gluten-free options. Tell us about allergies when you book.",
+      "aFr": "Oui, le menu a des plats végétariens et plusieurs options sans gluten. Signalez vos allergies à la réservation.",
+      "keywords": [
+        "vegetarian",
+        "vegan",
+        "gluten",
+        "allergy",
+        "allergies",
+        "diet",
+        "vegetarien",
+        "sans gluten",
+        "allergie"
+      ]
+    },
+    {
+      "q": "Can you host a group?",
+      "qFr": "Pouvez-vous accueillir un groupe ?",
+      "a": "Yes, up to 40 guests with set menus from $45 per person. Send a request and the manager will call you.",
+      "aFr": "Oui, jusqu'à 40 personnes avec des menus à partir de 45 $ par personne. Faites une demande et le gérant vous rappellera.",
+      "keywords": [
+        "group",
+        "party",
+        "event",
+        "private",
+        "birthday",
+        "groupe",
+        "evenement",
+        "prive",
+        "anniversaire",
+        "fete"
+      ]
+    },
+    {
+      "q": "Is there parking?",
+      "qFr": "Y a-t-il du stationnement ?",
+      "a": "This is an example set-up. A real restaurant would explain parking here.",
+      "aFr": "C'est un exemple de configuration. Un vrai restaurant expliquerait le stationnement ici.",
+      "keywords": [
+        "parking",
+        "park",
+        "stationnement"
+      ]
+    },
+    {
+      "q": "Do you do takeout?",
+      "qFr": "Faites-vous des plats à emporter ?",
+      "a": "Yes, call us to order takeout during opening hours.",
+      "aFr": "Oui, appelez-nous pour commander à emporter pendant les heures d'ouverture.",
+      "keywords": [
+        "takeout",
+        "take out",
+        "pickup",
+        "delivery",
+        "emporter",
+        "livraison"
+      ]
+    },
+    {
+      "q": "Where are you located?",
+      "qFr": "Où êtes-vous situés ?",
+      "a": "This is an example set-up. A real restaurant's address would go here.",
+      "aFr": "C'est un exemple de configuration. L'adresse du vrai restaurant irait ici.",
+      "keywords": [
+        "where",
+        "address",
+        "location",
+        "located",
+        "area",
+        "adresse",
+        "situe",
+        "secteur",
+        "zone"
+      ]
+    }
+  ]
 }

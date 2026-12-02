@@ -1,170 +1,170 @@
 {
- "languages": [
-  "en",
-  "fr"
- ],
- "color": "#ff4f00",
- "phone": "(437) 605-7968",
- "email": "ebandaenertech@gmail.com",
- "booking": true,
- "quotes": true,
- "leadEndpoint": "",
- "aiEndpoint": "",
- "clientId": "demo-trades",
- "businessName": "Your Plumbing & Heating",
- "headerColor": "#1e3a8a",
- "heroColor": "#1e3a8a",
- "sector": "Trades",
- "sectorFr": "Plomberie et chauffage",
- "tagline": "Plumbing, furnace and water heater service in Calgary. Request service 24/7.",
- "taglineFr": "Plomberie, fournaises et chauffe-eau à Calgary. Demandez un service 24 h/24.",
- "hours": "Monday to Friday, 7:00 AM - 5:00 PM, emergency line 24/7",
- "hoursFr": "lundi au vendredi, 7 h à 17 h, urgences 24 h/24",
- "services": [
-  {
-   "name": "Emergency repair",
-   "nameFr": "Réparation urgente"
-  },
-  {
-   "name": "Furnace service",
-   "nameFr": "Entretien de fournaise"
-  },
-  {
-   "name": "Water heater",
-   "nameFr": "Chauffe-eau"
-  },
-  {
-   "name": "Drain cleaning",
-   "nameFr": "Débouchage"
-  },
-  {
-   "name": "Other",
-   "nameFr": "Autre"
-  }
- ],
- "siteServices": [
-  {
-   "name": "Furnace tune-up",
-   "desc": "Inspection and cleaning before winter.",
-   "price": "From $149"
-  },
-  {
-   "name": "Water heaters",
-   "desc": "Repair or replacement, tank or tankless.",
-   "price": "Quote on visit"
-  },
-  {
-   "name": "Drain cleaning",
-   "desc": "Kitchen, bathroom and main lines.",
-   "price": "From $189"
-  },
-  {
-   "name": "Emergency service",
-   "desc": "Burst pipes, no heat, leaks.",
-   "price": "Call-out from $199"
-  }
- ],
- "faq": [
-  {
-   "q": "What are your hours?",
-   "qFr": "Quelles sont vos heures ?",
-   "a": "Office hours are Monday to Friday, 7:00 AM to 5:00 PM. For emergencies (no heat, burst pipe, major leak), call the emergency line any time.",
-   "aFr": "Le bureau est ouvert du lundi au vendredi, de 7 h à 17 h. En cas d'urgence (pas de chauffage, tuyau éclaté, grosse fuite), appelez la ligne d'urgence à toute heure.",
-   "keywords": [
-    "hours",
-    "open",
-    "close",
-    "closed",
-    "saturday",
-    "sunday",
-    "weekend",
-    "heures",
-    "ouvert",
-    "ferme",
-    "samedi",
-    "dimanche",
-    "horaire"
-   ]
-  },
-  {
-   "q": "I have no heat, what should I do?",
-   "qFr": "Je n'ai plus de chauffage, que faire ?",
-   "a": "If you have no heat, call us right away at the number on this page: it is treated as an emergency. Check that the thermostat is on and the furnace switch is not turned off.",
-   "aFr": "Sans chauffage, appelez-nous tout de suite au numéro de cette page : c'est traité en urgence. Vérifiez que le thermostat est allumé et que l'interrupteur de la fournaise n'est pas éteint.",
-   "keywords": [
-    "no heat",
-    "furnace not working",
-    "cold",
-    "heat",
-    "emergency",
-    "urgent",
-    "chauffage",
-    "fournaise",
-    "froid",
-    "urgence"
-   ]
-  },
-  {
-   "q": "How much is a furnace tune-up?",
-   "qFr": "Combien coûte l'entretien d'une fournaise ?",
-   "a": "A furnace tune-up starts at $149. Drain cleaning starts at $189. Larger jobs get a quote after a visit.",
-   "aFr": "L'entretien de fournaise commence à 149 $. Le débouchage commence à 189 $. Les gros travaux font l'objet d'un devis après visite.",
-   "keywords": [
-    "price",
-    "cost",
-    "how much",
-    "tune up",
-    "prix",
-    "cout",
-    "combien",
-    "entretien"
-   ]
-  },
-  {
-   "q": "Are you licensed?",
-   "qFr": "Êtes-vous certifiés ?",
-   "a": "This is an example set-up. A real company would list its licences and insurance here.",
-   "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici ses permis et assurances.",
-   "keywords": [
-    "licensed",
-    "license",
-    "certified",
-    "insured",
-    "permis",
-    "certifie",
-    "assure"
-   ]
-  },
-  {
-   "q": "Do you offer financing?",
-   "qFr": "Offrez-vous du financement ?",
-   "a": "This is an example set-up. A real company would explain its financing options here.",
-   "aFr": "C'est un exemple de configuration. Une vraie entreprise expliquerait ici ses options de financement.",
-   "keywords": [
-    "financing",
-    "finance",
-    "payment plan",
-    "monthly",
-    "financement",
-    "paiement"
-   ]
-  },
-  {
-   "q": "Where are you located?",
-   "qFr": "Où êtes-vous situés ?",
-   "a": "This is an example set-up. A real company would list the areas it serves here.",
-   "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici les secteurs desservis.",
-   "keywords": [
-    "where",
-    "address",
-    "location",
-    "located",
-    "area",
-    "adresse",
-    "situe",
-    "secteur",
-    "zone"
-   ]
-  }
- ]
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "color": "#ff4f00",
+  "phone": "(437) 605-7968",
+  "email": "ebandaenertech@gmail.com",
+  "booking": true,
+  "quotes": true,
+  "leadEndpoint": "https://script.google.com/macros/s/AKfycbzOvv7fJzY9tTJUM0goe14oRb8a0LFWSFAagyPp3EE3bAGF-os5CQs076z7uIT8HbVz/exec",
+  "aiEndpoint": "",
+  "clientId": "demo-trades",
+  "businessName": "Your Plumbing & Heating",
+  "headerColor": "#1e3a8a",
+  "heroColor": "#1e3a8a",
+  "sector": "Trades",
+  "sectorFr": "Plomberie et chauffage",
+  "tagline": "Plumbing, furnace and water heater service in Calgary. Request service 24/7.",
+  "taglineFr": "Plomberie, fournaises et chauffe-eau à Calgary. Demandez un service 24 h/24.",
+  "hours": "Monday to Friday, 7:00 AM - 5:00 PM, emergency line 24/7",
+  "hoursFr": "lundi au vendredi, 7 h à 17 h, urgences 24 h/24",
+  "services": [
+    {
+      "name": "Emergency repair",
+      "nameFr": "Réparation urgente"
+    },
+    {
+      "name": "Furnace service",
+      "nameFr": "Entretien de fournaise"
+    },
+    {
+      "name": "Water heater",
+      "nameFr": "Chauffe-eau"
+    },
+    {
+      "name": "Drain cleaning",
+      "nameFr": "Débouchage"
+    },
+    {
+      "name": "Other",
+      "nameFr": "Autre"
+    }
+  ],
+  "siteServices": [
+    {
+      "name": "Furnace tune-up",
+      "desc": "Inspection and cleaning before winter.",
+      "price": "From $149"
+    },
+    {
+      "name": "Water heaters",
+      "desc": "Repair or replacement, tank or tankless.",
+      "price": "Quote on visit"
+    },
+    {
+      "name": "Drain cleaning",
+      "desc": "Kitchen, bathroom and main lines.",
+      "price": "From $189"
+    },
+    {
+      "name": "Emergency service",
+      "desc": "Burst pipes, no heat, leaks.",
+      "price": "Call-out from $199"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are your hours?",
+      "qFr": "Quelles sont vos heures ?",
+      "a": "Office hours are Monday to Friday, 7:00 AM to 5:00 PM. For emergencies (no heat, burst pipe, major leak), call the emergency line any time.",
+      "aFr": "Le bureau est ouvert du lundi au vendredi, de 7 h à 17 h. En cas d'urgence (pas de chauffage, tuyau éclaté, grosse fuite), appelez la ligne d'urgence à toute heure.",
+      "keywords": [
+        "hours",
+        "open",
+        "close",
+        "closed",
+        "saturday",
+        "sunday",
+        "weekend",
+        "heures",
+        "ouvert",
+        "ferme",
+        "samedi",
+        "dimanche",
+        "horaire"
+      ]
+    },
+    {
+      "q": "I have no heat, what should I do?",
+      "qFr": "Je n'ai plus de chauffage, que faire ?",
+      "a": "If you have no heat, call us right away at the number on this page: it is treated as an emergency. Check that the thermostat is on and the furnace switch is not turned off.",
+      "aFr": "Sans chauffage, appelez-nous tout de suite au numéro de cette page : c'est traité en urgence. Vérifiez que le thermostat est allumé et que l'interrupteur de la fournaise n'est pas éteint.",
+      "keywords": [
+        "no heat",
+        "furnace not working",
+        "cold",
+        "heat",
+        "emergency",
+        "urgent",
+        "chauffage",
+        "fournaise",
+        "froid",
+        "urgence"
+      ]
+    },
+    {
+      "q": "How much is a furnace tune-up?",
+      "qFr": "Combien coûte l'entretien d'une fournaise ?",
+      "a": "A furnace tune-up starts at $149. Drain cleaning starts at $189. Larger jobs get a quote after a visit.",
+      "aFr": "L'entretien de fournaise commence à 149 $. Le débouchage commence à 189 $. Les gros travaux font l'objet d'un devis après visite.",
+      "keywords": [
+        "price",
+        "cost",
+        "how much",
+        "tune up",
+        "prix",
+        "cout",
+        "combien",
+        "entretien"
+      ]
+    },
+    {
+      "q": "Are you licensed?",
+      "qFr": "Êtes-vous certifiés ?",
+      "a": "This is an example set-up. A real company would list its licences and insurance here.",
+      "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici ses permis et assurances.",
+      "keywords": [
+        "licensed",
+        "license",
+        "certified",
+        "insured",
+        "permis",
+        "certifie",
+        "assure"
+      ]
+    },
+    {
+      "q": "Do you offer financing?",
+      "qFr": "Offrez-vous du financement ?",
+      "a": "This is an example set-up. A real company would explain its financing options here.",
+      "aFr": "C'est un exemple de configuration. Une vraie entreprise expliquerait ici ses options de financement.",
+      "keywords": [
+        "financing",
+        "finance",
+        "payment plan",
+        "monthly",
+        "financement",
+        "paiement"
+      ]
+    },
+    {
+      "q": "Where are you located?",
+      "qFr": "Où êtes-vous situés ?",
+      "a": "This is an example set-up. A real company would list the areas it serves here.",
+      "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici les secteurs desservis.",
+      "keywords": [
+        "where",
+        "address",
+        "location",
+        "located",
+        "area",
+        "adresse",
+        "situe",
+        "secteur",
+        "zone"
+      ]
+    }
+  ]
 }

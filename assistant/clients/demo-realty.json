@@ -1,165 +1,165 @@
 {
- "languages": [
-  "en",
-  "fr"
- ],
- "color": "#ff4f00",
- "phone": "(437) 605-7968",
- "email": "ebandaenertech@gmail.com",
- "booking": true,
- "quotes": false,
- "leadEndpoint": "",
- "aiEndpoint": "",
- "clientId": "demo-realty",
- "businessName": "Your Real Estate Team",
- "headerColor": "#334155",
- "heroColor": "#334155",
- "sector": "Real estate",
- "sectorFr": "Immobilier",
- "tagline": "Buying or selling in Calgary? Ask a question or book a free consultation any time.",
- "taglineFr": "Acheter ou vendre à Calgary ? Posez une question ou réservez une consultation à toute heure.",
- "hours": "Monday to Saturday, 9:00 AM - 7:00 PM",
- "hoursFr": "lundi au samedi, 9 h à 19 h",
- "services": [
-  {
-   "name": "Selling a home",
-   "nameFr": "Vendre une maison"
-  },
-  {
-   "name": "Buying a home",
-   "nameFr": "Acheter une maison"
-  },
-  {
-   "name": "Home valuation",
-   "nameFr": "Évaluation de maison"
-  },
-  {
-   "name": "Showing request",
-   "nameFr": "Demande de visite"
-  },
-  {
-   "name": "Other",
-   "nameFr": "Autre"
-  }
- ],
- "siteServices": [
-  {
-   "name": "Sell your home",
-   "desc": "Pricing, marketing, showings and negotiation.",
-   "price": "Consultation"
-  },
-  {
-   "name": "Buy a home",
-   "desc": "Search, showings and offers.",
-   "price": "Consultation"
-  },
-  {
-   "name": "Home valuation",
-   "desc": "What is your home worth today?",
-   "price": "On request"
-  },
-  {
-   "name": "Relocation",
-   "desc": "Moving to Calgary? We help you choose an area.",
-   "price": "Consultation"
-  }
- ],
- "faq": [
-  {
-   "q": "What are your hours?",
-   "qFr": "Quelles sont vos heures ?",
-   "a": "We answer Monday to Saturday, 9:00 AM to 7:00 PM. Showings can be booked in the evening.",
-   "aFr": "Nous répondons du lundi au samedi, de 9 h à 19 h. Les visites peuvent se faire en soirée.",
-   "keywords": [
-    "hours",
-    "open",
-    "close",
-    "closed",
-    "saturday",
-    "sunday",
-    "weekend",
-    "heures",
-    "ouvert",
-    "ferme",
-    "samedi",
-    "dimanche",
-    "horaire"
-   ]
-  },
-  {
-   "q": "What is my home worth?",
-   "qFr": "Combien vaut ma maison ?",
-   "a": "An agent can prepare a home valuation based on recent sales near you. Leave your details and the address, and they will contact you.",
-   "aFr": "Un agent peut préparer une évaluation selon les ventes récentes près de chez vous. Laissez vos coordonnées et l'adresse, il vous contactera.",
-   "keywords": [
-    "worth",
-    "value",
-    "valuation",
-    "appraisal",
-    "price my home",
-    "vaut",
-    "valeur",
-    "evaluation"
-   ]
-  },
-  {
-   "q": "Can I book a showing?",
-   "qFr": "Puis-je réserver une visite ?",
-   "a": "Yes. Tell us which listing and when you are free, and an agent will confirm the time.",
-   "aFr": "Oui. Indiquez l'annonce et vos disponibilités, un agent confirmera l'heure.",
-   "keywords": [
-    "showing",
-    "visit",
-    "see the house",
-    "tour",
-    "visite",
-    "voir"
-   ]
-  },
-  {
-   "q": "What are your fees?",
-   "qFr": "Quels sont vos frais ?",
-   "a": "This is an example set-up. A real brokerage would explain its commission here.",
-   "aFr": "C'est un exemple de configuration. Une vraie agence expliquerait ici sa commission.",
-   "keywords": [
-    "fees",
-    "commission",
-    "cost",
-    "how much",
-    "frais",
-    "combien"
-   ]
-  },
-  {
-   "q": "Do you help first-time buyers?",
-   "qFr": "Aidez-vous les premiers acheteurs ?",
-   "a": "Yes. We explain each step, from mortgage pre-approval to closing day.",
-   "aFr": "Oui. Nous expliquons chaque étape, de la préapprobation hypothécaire au jour de la signature.",
-   "keywords": [
-    "first time",
-    "first-time",
-    "new buyer",
-    "mortgage",
-    "premier achat",
-    "hypotheque"
-   ]
-  },
-  {
-   "q": "Where are you located?",
-   "qFr": "Où êtes-vous situés ?",
-   "a": "This is an example set-up. A real brokerage's office address would go here.",
-   "aFr": "C'est un exemple de configuration. L'adresse de la vraie agence irait ici.",
-   "keywords": [
-    "where",
-    "address",
-    "location",
-    "located",
-    "area",
-    "adresse",
-    "situe",
-    "secteur",
-    "zone"
-   ]
-  }
- ]
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "color": "#ff4f00",
+  "phone": "(437) 605-7968",
+  "email": "ebandaenertech@gmail.com",
+  "booking": true,
+  "quotes": false,
+  "leadEndpoint": "https://script.google.com/macros/s/AKfycbzOvv7fJzY9tTJUM0goe14oRb8a0LFWSFAagyPp3EE3bAGF-os5CQs076z7uIT8HbVz/exec",
+  "aiEndpoint": "",
+  "clientId": "demo-realty",
+  "businessName": "Your Real Estate Team",
+  "headerColor": "#334155",
+  "heroColor": "#334155",
+  "sector": "Real estate",
+  "sectorFr": "Immobilier",
+  "tagline": "Buying or selling in Calgary? Ask a question or book a free consultation any time.",
+  "taglineFr": "Acheter ou vendre à Calgary ? Posez une question ou réservez une consultation à toute heure.",
+  "hours": "Monday to Saturday, 9:00 AM - 7:00 PM",
+  "hoursFr": "lundi au samedi, 9 h à 19 h",
+  "services": [
+    {
+      "name": "Selling a home",
+      "nameFr": "Vendre une maison"
+    },
+    {
+      "name": "Buying a home",
+      "nameFr": "Acheter une maison"
+    },
+    {
+      "name": "Home valuation",
+      "nameFr": "Évaluation de maison"
+    },
+    {
+      "name": "Showing request",
+      "nameFr": "Demande de visite"
+    },
+    {
+      "name": "Other",
+      "nameFr": "Autre"
+    }
+  ],
+  "siteServices": [
+    {
+      "name": "Sell your home",
+      "desc": "Pricing, marketing, showings and negotiation.",
+      "price": "Consultation"
+    },
+    {
+      "name": "Buy a home",
+      "desc": "Search, showings and offers.",
+      "price": "Consultation"
+    },
+    {
+      "name": "Home valuation",
+      "desc": "What is your home worth today?",
+      "price": "On request"
+    },
+    {
+      "name": "Relocation",
+      "desc": "Moving to Calgary? We help you choose an area.",
+      "price": "Consultation"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What are your hours?",
+      "qFr": "Quelles sont vos heures ?",
+      "a": "We answer Monday to Saturday, 9:00 AM to 7:00 PM. Showings can be booked in the evening.",
+      "aFr": "Nous répondons du lundi au samedi, de 9 h à 19 h. Les visites peuvent se faire en soirée.",
+      "keywords": [
+        "hours",
+        "open",
+        "close",
+        "closed",
+        "saturday",
+        "sunday",
+        "weekend",
+        "heures",
+        "ouvert",
+        "ferme",
+        "samedi",
+        "dimanche",
+        "horaire"
+      ]
+    },
+    {
+      "q": "What is my home worth?",
+      "qFr": "Combien vaut ma maison ?",
+      "a": "An agent can prepare a home valuation based on recent sales near you. Leave your details and the address, and they will contact you.",
+      "aFr": "Un agent peut préparer une évaluation selon les ventes récentes près de chez vous. Laissez vos coordonnées et l'adresse, il vous contactera.",
+      "keywords": [
+        "worth",
+        "value",
+        "valuation",
+        "appraisal",
+        "price my home",
+        "vaut",
+        "valeur",
+        "evaluation"
+      ]
+    },
+    {
+      "q": "Can I book a showing?",
+      "qFr": "Puis-je réserver une visite ?",
+      "a": "Yes. Tell us which listing and when you are free, and an agent will confirm the time.",
+      "aFr": "Oui. Indiquez l'annonce et vos disponibilités, un agent confirmera l'heure.",
+      "keywords": [
+        "showing",
+        "visit",
+        "see the house",
+        "tour",
+        "visite",
+        "voir"
+      ]
+    },
+    {
+      "q": "What are your fees?",
+      "qFr": "Quels sont vos frais ?",
+      "a": "This is an example set-up. A real brokerage would explain its commission here.",
+      "aFr": "C'est un exemple de configuration. Une vraie agence expliquerait ici sa commission.",
+      "keywords": [
+        "fees",
+        "commission",
+        "cost",
+        "how much",
+        "frais",
+        "combien"
+      ]
+    },
+    {
+      "q": "Do you help first-time buyers?",
+      "qFr": "Aidez-vous les premiers acheteurs ?",
+      "a": "Yes. We explain each step, from mortgage pre-approval to closing day.",
+      "aFr": "Oui. Nous expliquons chaque étape, de la préapprobation hypothécaire au jour de la signature.",
+      "keywords": [
+        "first time",
+        "first-time",
+        "new buyer",
+        "mortgage",
+        "premier achat",
+        "hypotheque"
+      ]
+    },
+    {
+      "q": "Where are you located?",
+      "qFr": "Où êtes-vous situés ?",
+      "a": "This is an example set-up. A real brokerage's office address would go here.",
+      "aFr": "C'est un exemple de configuration. L'adresse de la vraie agence irait ici.",
+      "keywords": [
+        "where",
+        "address",
+        "location",
+        "located",
+        "area",
+        "adresse",
+        "situe",
+        "secteur",
+        "zone"
+      ]
+    }
+  ]
 }
