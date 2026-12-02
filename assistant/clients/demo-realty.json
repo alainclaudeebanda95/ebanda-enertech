@@ -11,7 +11,7 @@
  "leadEndpoint": "",
  "aiEndpoint": "",
  "clientId": "demo-realty",
- "businessName": "Demo Realty",
+ "businessName": "Your Real Estate Team",
  "headerColor": "#334155",
  "heroColor": "#334155",
  "sector": "Real estate",
@@ -119,8 +119,8 @@
   {
    "q": "What are your fees?",
    "qFr": "Quels sont vos frais ?",
-   "a": "This is a demo business. A real brokerage would explain its commission here.",
-   "aFr": "C'est une entreprise de démonstration. Une vraie agence expliquerait ici sa commission.",
+   "a": "This is an example set-up. A real brokerage would explain its commission here.",
+   "aFr": "C'est un exemple de configuration. Une vraie agence expliquerait ici sa commission.",
    "keywords": [
     "fees",
     "commission",
@@ -147,8 +147,8 @@
   {
    "q": "Where are you located?",
    "qFr": "Où êtes-vous situés ?",
-   "a": "This is a demo business. A real brokerage's office address would go here.",
-   "aFr": "C'est une entreprise de démonstration. L'adresse de la vraie agence irait ici.",
+   "a": "This is an example set-up. A real brokerage's office address would go here.",
+   "aFr": "C'est un exemple de configuration. L'adresse de la vraie agence irait ici.",
    "keywords": [
     "where",
     "address",

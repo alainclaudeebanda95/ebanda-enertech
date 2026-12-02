@@ -11,7 +11,7 @@
  "leadEndpoint": "",
  "aiEndpoint": "",
  "clientId": "demo-trades",
- "businessName": "Demo Plumbing & Heating",
+ "businessName": "Your Plumbing & Heating",
  "headerColor": "#1e3a8a",
  "heroColor": "#1e3a8a",
  "sector": "Trades",
@@ -123,8 +123,8 @@
   {
    "q": "Are you licensed?",
    "qFr": "Êtes-vous certifiés ?",
-   "a": "This is a demo business. A real company would list its licences and insurance here.",
-   "aFr": "C'est une entreprise de démonstration. Une vraie entreprise indiquerait ici ses permis et assurances.",
+   "a": "This is an example set-up. A real company would list its licences and insurance here.",
+   "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici ses permis et assurances.",
    "keywords": [
     "licensed",
     "license",
@@ -138,8 +138,8 @@
   {
    "q": "Do you offer financing?",
    "qFr": "Offrez-vous du financement ?",
-   "a": "This is a demo business. A real company would explain its financing options here.",
-   "aFr": "C'est une entreprise de démonstration. Une vraie entreprise expliquerait ici ses options de financement.",
+   "a": "This is an example set-up. A real company would explain its financing options here.",
+   "aFr": "C'est un exemple de configuration. Une vraie entreprise expliquerait ici ses options de financement.",
    "keywords": [
     "financing",
     "finance",
@@ -152,8 +152,8 @@
   {
    "q": "Where are you located?",
    "qFr": "Où êtes-vous situés ?",
-   "a": "This is a demo business. A real company would list the areas it serves here.",
-   "aFr": "C'est une entreprise de démonstration. Une vraie entreprise indiquerait ici les secteurs desservis.",
+   "a": "This is an example set-up. A real company would list the areas it serves here.",
+   "aFr": "C'est un exemple de configuration. Une vraie entreprise indiquerait ici les secteurs desservis.",
    "keywords": [
     "where",
     "address",

@@ -11,7 +11,7 @@
  "leadEndpoint": "",
  "aiEndpoint": "",
  "clientId": "demo-cleaning",
- "businessName": "Demo Cleaning Co.",
+ "businessName": "Your Cleaning Company",
  "headerColor": "#0f766e",
  "heroColor": "#0f766e",
  "sector": "Cleaning",
@@ -149,8 +149,8 @@
   {
    "q": "Where are you located?",
    "qFr": "Où êtes-vous situés ?",
-   "a": "This is a demo business. A real client would list the Calgary areas it serves here.",
-   "aFr": "C'est une entreprise de démonstration. Un vrai client indiquerait ici les quartiers de Calgary desservis.",
+   "a": "This is an example set-up. A real client would list the Calgary areas it serves here.",
+   "aFr": "C'est un exemple de configuration. Un vrai client indiquerait ici les quartiers de Calgary desservis.",
    "keywords": [
     "where",
     "address",

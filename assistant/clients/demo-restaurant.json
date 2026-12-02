@@ -11,7 +11,7 @@
  "leadEndpoint": "",
  "aiEndpoint": "",
  "clientId": "demo-restaurant",
- "businessName": "Demo Bistro",
+ "businessName": "Your Restaurant",
  "headerColor": "#7c2d12",
  "heroColor": "#7c2d12",
  "sector": "Restaurant",
@@ -120,8 +120,8 @@
   {
    "q": "Is there parking?",
    "qFr": "Y a-t-il du stationnement ?",
-   "a": "This is a demo business. A real restaurant would explain parking here.",
-   "aFr": "C'est une entreprise de démonstration. Un vrai restaurant expliquerait le stationnement ici.",
+   "a": "This is an example set-up. A real restaurant would explain parking here.",
+   "aFr": "C'est un exemple de configuration. Un vrai restaurant expliquerait le stationnement ici.",
    "keywords": [
     "parking",
     "park",
@@ -145,8 +145,8 @@
   {
    "q": "Where are you located?",
    "qFr": "Où êtes-vous situés ?",
-   "a": "This is a demo business. A real restaurant's address would go here.",
-   "aFr": "C'est une entreprise de démonstration. L'adresse du vrai restaurant irait ici.",
+   "a": "This is an example set-up. A real restaurant's address would go here.",
+   "aFr": "C'est un exemple de configuration. L'adresse du vrai restaurant irait ici.",
    "keywords": [
     "where",
     "address",

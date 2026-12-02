@@ -117,6 +117,11 @@
       if (root.classList.contains('open')) { if (!started) { started = true; greet(); } input.focus(); }
     });
     root.querySelector('.eba-x').addEventListener('click', function () { root.classList.remove('open'); btn.focus(); });
+    window.ebandaAssistant = {
+      open: function () { if (!root.classList.contains('open')) btn.click(); },
+      ask: function (q) { window.ebandaAssistant.open(); setTimeout(function () { user(q); handle(q); }, 150); }
+    };
+    if (script && script.getAttribute('data-open') === 'true' && window.innerWidth > 900) btn.click();
     root.querySelector('form').addEventListener('submit', function (e) {
       e.preventDefault(); var v = input.value.trim(); if (!v) return; input.value = ''; user(v); handle(v);
     });

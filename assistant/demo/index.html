@@ -3,59 +3,101 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Demo client website · Ebanda EnerTech virtual assistant</title>
+<title>AI Virtual Assistant for your website · Ebanda EnerTech</title>
+<meta name="description" content="Ebanda EnerTech installs an AI virtual assistant on your website. It answers customer questions 24/7 and sends you every booking and quote request. Try it for your industry.">
 <style>
-body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1e293b;background:#f1f5f9}
-.bar{background:#fff7ed;border-bottom:2px solid #fdba74;padding:12px 20px;font-size:14.5px}
-.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
-.bar b{color:#9a3412}.bar a{color:#9a3412;font-weight:600}
-header{color:#fff;padding:56px 20px}
-.wrap{max-width:980px;margin:0 auto}
-.tag{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:13px;margin-bottom:12px}
-h1{font-size:clamp(30px,5vw,46px);margin:0 0 10px;line-height:1.1}
-header p{font-size:18px;opacity:.92;margin:0 0 22px;max-width:580px}
-.cta{display:inline-block;background:#ff4f00;color:#fff;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600}
-main{padding:40px 20px}
-.note{font-size:13.5px;color:#64748b;margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
-.card{background:#fff;border-radius:12px;padding:20px;border:1px solid #e2e8f0}
-.card h2{font-size:18px;margin:0 0 6px}.card p{margin:0;color:#475569}
-.price{color:#c2410c;font-weight:600;margin-top:8px!important}
-footer{padding:30px 20px 90px;color:#64748b;font-size:14px;text-align:center}
+:root{--acc:#ff4f00;--ink:#141517;--mute:#475569;--line:#e2e8f0}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f6f6f7}
+a{color:#c2410c}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:17px}.brand span{color:var(--acc)}
+.top a.back{font-size:14px;color:var(--mute)}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.1;margin:22px 0 12px;max-width:760px}
+.lead{font-size:18px;color:var(--mute);max-width:680px;margin:0 0 26px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.tabs a{display:inline-block;padding:9px 14px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:var(--ink);text-decoration:none;font-size:14.5px;min-height:40px}
+.tabs a[aria-current="page"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.cols{grid-template-columns:1fr}}
+.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.box h2{font-size:19px;margin:0 0 6px}.box p{margin:0 0 12px;color:var(--mute)}
+.qs{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.qs button{text-align:left;background:#fff7ed;border:1px solid #fdba74;border-radius:10px;padding:11px 14px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer;min-height:44px}
+.qs button:hover{background:#ffedd5}
+.step{display:flex;gap:12px;margin:12px 0}.step b.n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:14px}
+.mail{border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;background:#f8fafc;margin-top:6px}
+.mail .sub{font-weight:600;margin-bottom:4px}.mail .meta{color:#64748b;font-size:12.5px;margin-bottom:6px}
+.tag{display:inline-block;font-size:12px;color:#64748b;background:#f1f5f9;border-radius:6px;padding:2px 8px;margin-top:8px}
+.price{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin:22px 0 10px}
+.price strong{font-size:22px}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:13px 20px;border-radius:10px;min-height:44px}
+ul.inc{margin:8px 0 0;padding-left:20px;color:var(--mute)}
+footer{color:#64748b;font-size:14px;padding:30px 0 100px}
 </style>
 </head>
 <body>
-<div class="bar"><div class="wrap">
-<span><b>Demo website.</b> <span id="bizName">This business</span> is fictional. Its services and prices are invented to show how the <b>Ebanda EnerTech virtual assistant</b> works on a client's site. Ebanda EnerTech does not provide these services.</span>
-<a href="../">See all demos</a>
-</div></div>
-<header id="hero"><div class="wrap">
-<span class="tag" id="sector"></span>
-<h1 id="name"></h1>
-<p id="tagline"></p>
-<a class="cta" href="#services">See services</a>
-</div></header>
-<main class="wrap" id="services">
-<p class="note">Services of the fictional business (example content):</p>
-<div class="grid" id="grid"></div>
-</main>
-<footer><span id="foot"></span> is fictional. Virtual assistant © 2026 Ebanda EnerTech. Click the orange button at the bottom right to try it.</footer>
+<div class="wrap">
+<div class="top"><a class="brand" href="../../">Ebanda <span>EnerTech</span></a><a class="back" href="../../#services">← All services</a></div>
+
+<h1>An AI virtual assistant on your website, answering customers 24/7</h1>
+<p class="lead">Ebanda EnerTech builds and installs it for you. It answers your customers' common questions, takes booking and quote requests day and night, and sends every request straight to you. Choose your industry and try it as if you were one of your customers.</p>
+
+<nav class="tabs" aria-label="Industries" id="tabs"></nav>
+
+<div class="cols">
+  <section class="box">
+    <h2 id="tryTitle">Try it as a customer</h2>
+    <p>Click a question, or type your own in the assistant at the bottom right.</p>
+    <div class="qs" id="qs"></div>
+    <span class="tag">Example set-up. The answers are written with each client, using their real hours, prices and policies.</span>
+  </section>
+
+  <section class="box">
+    <h2>What you get</h2>
+    <div class="step"><b class="n">1</b><div><b>Your customer asks or books</b><br><span style="color:var(--mute)">Even at 9 PM or on Sunday, the assistant answers and collects the request.</span></div></div>
+    <div class="step"><b class="n">2</b><div><b>You receive it right away</b><br><span style="color:var(--mute)">By email, and in a shared Google Sheet of all your requests.</span>
+      <div class="mail"><div class="meta">To: you · From: your website assistant</div><div class="sub" id="mailSub">Booking request: Sam Taylor, 403-555-0142</div><div id="mailBody">Service: Oil change · When: tomorrow morning</div></div></div></div>
+    <div class="step"><b class="n">3</b><div><b>Your team confirms</b><br><span style="color:var(--mute)">The assistant never confirms on its own. It says it is a virtual assistant and offers to reach a person.</span></div></div>
+  </section>
+</div>
+
+<section class="box" style="margin-top:20px">
+  <div class="price">
+    <div><h2 style="margin:0">AI Virtual Assistant and Quote Requests</h2><strong>From $1,500 setup + $150/month</strong></div>
+    <a class="btn" href="../../#contact">Book a business assessment</a>
+  </div>
+  <ul class="inc">
+    <li>Installed on your existing website (WordPress, Wix, Squarespace, Shopify)</li>
+    <li>Up to 30 questions and answers written with you, in English and French</li>
+    <li>Booking and quote request forms for your services, sent to you by email and Google Sheets</li>
+    <li>1 hour of training, 30 days of adjustments, then monthly hosting, monitoring and a short report</li>
+  </ul>
+</section>
+
+<footer>© 2026 Ebanda EnerTech · Calgary, Alberta · (437) 605-7968 · ebandaenertech@gmail.com · All rights reserved</footer>
+</div>
+
 <script>
 (function(){
-  var ids=['test-garage','demo-cleaning','demo-salon','demo-restaurant','demo-trades','demo-realty'];
-  var biz=new URLSearchParams(location.search).get('biz'); if(ids.indexOf(biz)<0) biz='test-garage';
-  var url='../clients/'+biz+'.json';
-  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
-  fetch(url,{cache:'no-cache'}).then(function(r){return r.json();}).then(function(c){
-    document.title=c.businessName+' · Demo website · Ebanda EnerTech virtual assistant';
-    ['bizName','foot','name'].forEach(function(i){document.getElementById(i).textContent=c.businessName;});
-    document.getElementById('sector').textContent=c.sector||'';
-    document.getElementById('tagline').textContent=c.tagline||'';
-    document.getElementById('hero').style.background=c.heroColor||'#1f3a5f';
-    document.getElementById('grid').innerHTML=(c.siteServices||[]).map(function(s){return '<div class="card"><h2>'+esc(s.name)+'</h2><p>'+esc(s.desc)+'</p><p class="price">'+esc(s.price)+'</p></div>';}).join('');
-    var s=document.createElement('script'); s.src='../widget.js'; s.setAttribute('data-config',url); s.defer=true; document.body.appendChild(s);
-  });
+  var S={
+    'test-garage':{label:'Auto repair',who:'an auto repair shop',qs:['Are you open on Saturday?','How much is a synthetic oil change?','Can I come today without an appointment?','I want to book an oil change'],mail:['Booking request: Sam Taylor, 403-555-0142','Service: Oil change · When: tomorrow morning']},
+    'demo-cleaning':{label:'Cleaning',who:'a cleaning company',qs:['How much does a deep cleaning cost?','Do you bring your own supplies?','Are you insured?','I need a quote for a move-out cleaning'],mail:['Quote request: Priya Shah, 587-555-0110','Service: Move-out cleaning · 3-bedroom house, Dec 15']},
+    'demo-salon':{label:'Salon',who:'a hair salon',qs:['How much is a haircut?','What is your cancellation policy?','Do you take walk-ins?','I want to book a colour appointment'],mail:['Booking request: Maria Lopez, 403-555-0175','Service: Colour · When: Friday afternoon']},
+    'demo-restaurant':{label:'Restaurant',who:'a restaurant',qs:['Do you have gluten-free options?','Can you host a group of 25?','Do you do takeout?','I want to book a table for Saturday'],mail:['Booking request: David Chen, 825-555-0133','Service: Table reservation · Saturday 7 PM, 4 people']},
+    'demo-trades':{label:'Plumbing and heating',who:'a plumbing and heating company',qs:['I have no heat, what should I do?','How much is a furnace tune-up?','Do you offer financing?','I need a quote for a new water heater'],mail:['Quote request: Tom Becker, 403-555-0188','Service: Water heater · 50-gallon tank, leaking']},
+    'demo-realty':{label:'Real estate',who:'a real estate agent',qs:['What is my home worth?','Can I book a showing?','Do you help first-time buyers?','I want to sell my house'],mail:['Booking request: Aisha Khan, 587-555-0121','Service: Selling a home · Consultation next week']}
+  };
+  var ids=Object.keys(S), biz=new URLSearchParams(location.search).get('biz'); if(!S[biz]) biz='test-garage';
+  var cur=S[biz];
+  document.getElementById('tabs').innerHTML=ids.map(function(k){return '<a href="?biz='+k+'"'+(k===biz?' aria-current="page"':'')+'>'+S[k].label+'</a>';}).join('');
+  document.getElementById('tryTitle').textContent='Try it as a customer of '+cur.who;
+  document.getElementById('mailSub').textContent=cur.mail[0];
+  document.getElementById('mailBody').textContent=cur.mail[1];
+  var qs=document.getElementById('qs');
+  cur.qs.forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q;b.addEventListener('click',function(){if(window.ebandaAssistant)window.ebandaAssistant.ask(q);});qs.appendChild(b);});
+  var s=document.createElement('script'); s.src='../widget.js'; s.setAttribute('data-config','../clients/'+biz+'.json'); document.body.appendChild(s);
 })();
 </script>
 </body>

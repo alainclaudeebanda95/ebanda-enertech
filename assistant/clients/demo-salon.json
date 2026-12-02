@@ -11,7 +11,7 @@
  "leadEndpoint": "",
  "aiEndpoint": "",
  "clientId": "demo-salon",
- "businessName": "Demo Hair Studio",
+ "businessName": "Your Salon",
  "headerColor": "#9d174d",
  "heroColor": "#9d174d",
  "sector": "Salon",
@@ -150,8 +150,8 @@
   {
    "q": "Where are you located?",
    "qFr": "Où êtes-vous situés ?",
-   "a": "This is a demo business. A real salon's address and parking details would go here.",
-   "aFr": "C'est une entreprise de démonstration. L'adresse et le stationnement du vrai salon iraient ici.",
+   "a": "This is an example set-up. A real salon's address and parking details would go here.",
+   "aFr": "C'est un exemple de configuration. L'adresse et le stationnement du vrai salon iraient ici.",
    "keywords": [
     "where",
     "address",
